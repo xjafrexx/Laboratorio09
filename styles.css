@@ -1,0 +1,161 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: lightblue;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: lightgray;
+    padding: 15px;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: black;
+}
+
+main {
+    padding: 20px;
+}
+
+.caja {
+    width: 100px;
+    padding: 20px;
+    border: 2px solid green;
+    margin: 5px;
+    background: black;
+    color: white;
+}
+
+.con-border {
+    box-sizing: border-box;
+}
+
+.flex-container {
+    display: flex;
+    background: blue;
+    padding: 10px;
+    justify-content: space-around;
+}
+
+.flex-item {
+    flex: 1;
+    text-align: center;
+    border-radius: 6px;
+}
+
+.dashboard-container {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    min-height: 70vh;
+}
+
+.sidebar {
+    background: darkblue;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 10px;
+    margin: 5px 0;
+    background: blue;
+    border-radius: 3px;
+}
+
+.contenido {
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.tarjeta {
+    background: lightgray;
+    padding: 30px;
+    border: 2px solid gray;
+    text-align: center;
+    border-radius: 5px;
+    min-width: 150px;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+}
+
+.imagen {
+    border: 2px solid black;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+.imagen img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.landing-body {
+    margin: 0;
+}
+
+.landing-header {
+    background: navy;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.landing-nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+.landing-main {
+    min-height: 70vh;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 400px;
+    background: lightblue;
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin: 10px;
+}
+
+button {
+    padding: 15px 30px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.landing-footer {
+    background: navy;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
